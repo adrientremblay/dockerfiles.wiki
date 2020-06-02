@@ -1,5 +1,5 @@
 # Build
-`docker build -t my-ros-k-app`
+`docker build -t my-ros-k-app .`
 
 # Run
 `docker run -p 8000:11311 -it --rm --name my-running-app my-ros-k-app `
