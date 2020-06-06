@@ -6,3 +6,5 @@
 
 # Open another terminal of running image
 `docker exec -it my-running-app bash`
+
+Now you should be able to open localhost:5000 and be greeted with a working base-station page.
